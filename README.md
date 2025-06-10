@@ -492,5 +492,4 @@ The most promising breakthroughs stem from using these technologies to enhance h
 <div align="center">
   <a href="#-understanding-ai-technologies">⬆️ Back to top ⬆️</a>
   
-  <img src="https://img.shields.io/badge/Made_with-💻_&_🧠-blue?style=for-the-badge" alt="Made with">
 </div>
